@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LLM 작업 모음</title>
+    <meta name="description" content="LLM 모델·스킬·플러그인 GitHub 링크 모음" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <p class="eyebrow">SeA9612 · Portfolio</p>
+        <h1 id="title">LLM 작업 모음</h1>
+        <p id="intro" class="intro"></p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="controls">
+        <label class="search">
+          <span class="sr-only">찾기</span>
+          <input id="q" type="search" placeholder="이름, 설명, 태그로 찾기" autocomplete="off" />
+        </label>
+        <nav id="tabs" class="tabs" aria-label="분류"></nav>
+      </div>
+      <p id="count" class="count" aria-live="polite"></p>
+      <div id="list"></div>
+    </main>
+
+    <footer class="wrap foot">
+      <a href="privacy.html">개인정보처리방침</a>
+      <span>·</span>
+      <a href="https://github.com/SeA9612">GitHub</a>
+    </footer>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
