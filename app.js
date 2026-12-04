@@ -22,10 +22,16 @@ function card(link) {
   return el(
     'li',
     { class: 'card' },
-    el('a', { href: safeUrl(link.url), target: '_blank', rel: 'noopener' },
-      el('span', { class: 'card-name' }, link.name || '(이름 없음)'),
-      el('span', { class: 'card-url' }, (link.url || '').replace(/^https?:\/\/(www\.)?/, '')),
-    ),
+    // 비공개 저장소는 링크 없이 이름과 "비공개" 표시만 보여 준다 (눌러도 남은 열 수 없으므로)
+    link.private || !link.url
+      ? el('div', { class: 'card-head' },
+          el('span', { class: 'card-name' }, link.name || '(이름 없음)'),
+          el('span', { class: 'card-url' }, el('span', { class: 'badge' }, '비공개'), ' 저장소라 소개만 보여요'),
+        )
+      : el('a', { href: safeUrl(link.url), target: '_blank', rel: 'noopener' },
+          el('span', { class: 'card-name' }, link.name || '(이름 없음)'),
+          el('span', { class: 'card-url' }, link.url.replace(/^https?:\/\/(www\.)?/, '')),
+        ),
     link.description ? el('p', { class: 'card-desc' }, link.description) : null,
     link.tags?.length ? el('ul', { class: 'tags' }, link.tags.map((t) => el('li', {}, t))) : null,
   );

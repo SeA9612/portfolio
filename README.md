@@ -30,7 +30,7 @@ npx serve .
 |---|---|
 | `index.html` / `app.js` / `style.css` | 화면 |
 | `links.json` | 링크 목록 (사용자가 직접 수정) |
-| `privacy.html` | 개인정보처리방침 (Google OAuth 앱 "상영실" 동의 화면용) |
+| `privacy.html` | 개인정보처리방침 (Google OAuth 앱 "상영실" 동의 화면용 — Google 에 등록된 앱 이름이라 그대로 둠) |
 
 ## 공개 주소
-GitHub Pages 를 켜면 `https://sea9612.github.io/portfolio/` 에서 열립니다. 무료 계정은 **공개 저장소**에서만 Pages 를 쓸 수 있어 지금(비공개)은 열리지 않습니다.
+공개 저장소 + GitHub Pages(main 브랜치 루트)로 `https://sea9612.github.io/portfolio/` 에서 열립니다. 비공개 저장소 카드는 `links.json` 에 `"private": true` 를 넣고 `url` 을 빼면 링크 없이 "비공개" 표시만 보입니다.

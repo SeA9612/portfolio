@@ -161,7 +161,8 @@ h1 {
   border-color: var(--accent);
 }
 
-.card a {
+.card a,
+.card-head {
   display: flex;
   flex-direction: column;
   color: inherit;
@@ -240,4 +241,13 @@ h1 {
   height: 1px;
   overflow: hidden;
   clip: rect(0 0 0 0);
+}
+
+.badge {
+  display: inline-block;
+  margin-right: 0.3rem;
+  padding: 0 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 0.72rem;
 }
