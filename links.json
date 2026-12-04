@@ -125,6 +125,17 @@
       ]
     },
     {
+      "category": "web",
+      "name": "오늘의 진짜 정보판 (T04)",
+      "url": "https://sea9612.github.io/t04-real-information-board/",
+      "description": "원/달러 환율을 공개 API 로 보여 주는 정보판. 데이터가 안 올 때도 마지막 값을 지키고 \"오래된 값\"과 원인·다음 조치를 알려 줘요 (원/100엔·원/위안, 환율 계산기 포함)",
+      "tags": [
+        "웹사이트",
+        "환율",
+        "공개 데이터"
+      ]
+    },
+    {
       "category": "tool",
       "name": "ScreenPen",
       "url": "https://github.com/SeA9612/ScreenPen",
