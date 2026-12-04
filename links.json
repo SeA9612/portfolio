@@ -144,15 +144,6 @@
         "크롬 확장",
         "유튜브"
       ]
-    },
-    {
-      "category": "plugin",
-      "name": "rea",
-      "url": "https://github.com/SeA9612/rea",
-      "description": "에이전트로 앱 동작부터 바이너리까지 리버스 엔지니어링 (포크)",
-      "tags": [
-        "리버스 엔지니어링"
-      ]
     }
   ]
 }
