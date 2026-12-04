@@ -40,7 +40,7 @@
     },
     {
       "category": "ai",
-      "name": "ai-character-assistant",
+      "name": "AI 캐릭터 비서",
       "url": "https://github.com/SeA9612/ai-character-assistant",
       "description": "Open-LLM-VTuber 기반 AI 캐릭터 비서 (음성 대화, 화면 인식, 데스크톱 펫 모드)",
       "tags": [
@@ -50,7 +50,7 @@
     },
     {
       "category": "ai",
-      "name": "3D-AI-Virtual-Character",
+      "name": "3D AI 버츄얼 캐릭터",
       "private": true,
       "description": "바탕화면에 사는 3D AI 친구 \"니나\" — 설치해서 쓰는 개인용 3D 버츄얼 캐릭터",
       "tags": [
@@ -61,7 +61,7 @@
     },
     {
       "category": "ai",
-      "name": "live2d-ai",
+      "name": "AI 2D 캐릭터",
       "private": true,
       "description": "외형·움직임·목소리·성격을 레고 파츠처럼 조립하고 기억을 이어 가는 한국어 데스크톱 AI 친구 (Live2D)",
       "tags": [
@@ -126,7 +126,7 @@
     },
     {
       "category": "web",
-      "name": "오늘의 진짜 정보판 (T04)",
+      "name": "오늘의 환율",
       "url": "https://sea9612.github.io/t04-real-information-board/",
       "description": "원/달러 환율을 공개 API 로 보여 주는 정보판. 데이터가 안 올 때도 마지막 값을 지키고 \"오래된 값\"과 원인·다음 조치를 알려 줘요 (원/100엔·원/위안, 환율 계산기 포함)",
       "tags": [
