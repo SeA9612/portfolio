@@ -42,6 +42,28 @@
     },
     {
       "category": "mine",
+      "name": "3D-AI-Virtual-Character",
+      "url": "https://github.com/SeA9612/3D-AI-Virtual-Character",
+      "description": "바탕화면에 사는 3D AI 친구 \"니나\" — 설치해서 쓰는 개인용 3D 버츄얼 캐릭터",
+      "tags": [
+        "캐릭터",
+        "3D",
+        "데스크톱"
+      ]
+    },
+    {
+      "category": "mine",
+      "name": "live2d-ai",
+      "url": "https://github.com/SeA9612/live2d-ai",
+      "description": "외형·움직임·목소리·성격을 레고 파츠처럼 조립하고 기억을 이어 가는 한국어 데스크톱 AI 친구 (Live2D)",
+      "tags": [
+        "캐릭터",
+        "Live2D",
+        "데스크톱"
+      ]
+    },
+    {
+      "category": "mine",
       "name": "security-agent-toolkit",
       "url": "https://github.com/SeA9612/security-agent-toolkit",
       "description": "보안 점검용 에이전트 도구 모음",
