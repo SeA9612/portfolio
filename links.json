@@ -2,10 +2,22 @@
   "title": "LLM 작업 모음",
   "intro": "직접 만들었거나 즐겨 쓰는 LLM 모델·스킬·플러그인을 모아 둔 곳이에요.",
   "categories": [
-    { "id": "mine", "name": "내가 만든 것" },
-    { "id": "model", "name": "모델" },
-    { "id": "skill", "name": "스킬·프롬프트" },
-    { "id": "plugin", "name": "플러그인·도구" }
+    {
+      "id": "mine",
+      "name": "내가 만든 것"
+    },
+    {
+      "id": "model",
+      "name": "모델"
+    },
+    {
+      "id": "skill",
+      "name": "스킬·프롬프트"
+    },
+    {
+      "id": "plugin",
+      "name": "플러그인·도구"
+    }
   ],
   "links": [
     {
@@ -13,28 +25,50 @@
       "name": "AI-Agent",
       "url": "https://github.com/SeA9612/AI-Agent",
       "description": "직무와 페르소나를 갖춘 AI 에이전트 팀의 한국어 프롬프트와 사용 가이드",
-      "tags": ["에이전트", "프롬프트"]
+      "tags": [
+        "에이전트",
+        "프롬프트"
+      ]
     },
     {
       "category": "mine",
       "name": "ai-character-assistant",
       "url": "https://github.com/SeA9612/ai-character-assistant",
       "description": "Open-LLM-VTuber 기반 AI 캐릭터 비서 (음성 대화, 화면 인식, 데스크톱 펫 모드)",
-      "tags": ["캐릭터", "음성"]
+      "tags": [
+        "캐릭터",
+        "음성"
+      ]
     },
     {
       "category": "mine",
       "name": "security-agent-toolkit",
       "url": "https://github.com/SeA9612/security-agent-toolkit",
       "description": "보안 점검용 에이전트 도구 모음",
-      "tags": ["보안", "에이전트"]
+      "tags": [
+        "보안",
+        "에이전트"
+      ]
+    },
+    {
+      "category": "mine",
+      "name": "Viewer 모바일 앱",
+      "url": "https://github.com/SeA9612/cloud-viewer-page#-모바일-앱--viewer",
+      "description": "내 클라우드 OTT 사이트 Viewer 를 폰에서 바로 보는 안드로이드 앱 (Kotlin·Compose, 지문 잠금, 백그라운드 재생·PiP, 이어 보기, 앱 안 업데이트)",
+      "tags": [
+        "안드로이드",
+        "Kotlin",
+        "Claude Code"
+      ]
     },
     {
       "category": "plugin",
       "name": "rea",
       "url": "https://github.com/SeA9612/rea",
       "description": "에이전트로 앱 동작부터 바이너리까지 리버스 엔지니어링 (포크)",
-      "tags": ["리버스 엔지니어링"]
+      "tags": [
+        "리버스 엔지니어링"
+      ]
     }
   ]
 }
