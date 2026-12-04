@@ -52,6 +52,28 @@
     },
     {
       "category": "mine",
+      "name": "에이전트작업규칙 · Claude 버전",
+      "url": "https://github.com/SeA9612/agent-work-rules-claude-vr",
+      "description": "Claude Code 에서 작은 작업을 모델 등급별 일꾼에게 나눠 맡기고, 검수하고, 보고받는 스킬",
+      "tags": [
+        "스킬",
+        "에이전트",
+        "Claude Code"
+      ]
+    },
+    {
+      "category": "mine",
+      "name": "에이전트작업규칙 · Orca 버전",
+      "url": "https://github.com/SeA9612/orca-agent-rules.vr",
+      "description": "Orca 에서 AI 일꾼(Claude·Codex)에게 작업을 나눠 맡기고, 강제 장치와 자동 검수로 관리하는 Claude Code 스킬",
+      "tags": [
+        "스킬",
+        "에이전트",
+        "Orca"
+      ]
+    },
+    {
+      "category": "mine",
       "name": "Viewer 웹사이트",
       "url": "https://github.com/SeA9612/cloud-viewer-page",
       "description": "처음 만든 웹페이지. 여러 클라우드에 흩어진 영상·사진·만화·음악을 한곳에서 보는 나만의 OTT (이어 보기, 별표·모음, 계정 나누기)",
