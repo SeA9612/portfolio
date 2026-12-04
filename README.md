@@ -15,7 +15,7 @@
 }
 ```
 
-- `category` 는 `categories` 의 `id` 중 하나 (`mine`, `model`, `skill`, `plugin`). 분류를 늘리려면 `categories` 에 한 줄 추가
+- `category` 는 `categories` 의 `id` 중 하나 (`ai`, `web`, `tool`, `model`, `skill`, `plugin`). 분류를 늘리려면 `categories` 에 한 줄 추가
 - 항목 사이에 쉼표(,)를 빠뜨리면 화면에 "읽지 못했어요" 안내가 나옵니다
 
 ## 내 PC 에서 보기
