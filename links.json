@@ -72,16 +72,6 @@
     },
     {
       "category": "ai",
-      "name": "security-agent-toolkit",
-      "url": "https://github.com/SeA9612/security-agent-toolkit",
-      "description": "보안 점검용 에이전트 도구 모음",
-      "tags": [
-        "보안",
-        "에이전트"
-      ]
-    },
-    {
-      "category": "ai",
       "name": "에이전트작업규칙 · Claude 버전",
       "url": "https://github.com/SeA9612/agent-work-rules-claude-vr",
       "description": "Claude Code 에서 작은 작업을 모델 등급별 일꾼에게 나눠 맡기고, 검수하고, 보고받는 스킬",
