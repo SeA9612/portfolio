@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" fill="none">
+  <defs>
+    <pattern id="g4" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#D5D0C3" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="280" fill="#E6E2D7"/>
+  <rect width="480" height="280" fill="url(#g4)"/>
+  <!-- Phone -->
+  <rect x="64" y="54" width="102" height="168" rx="18" fill="#141815" stroke="#194D3B" stroke-width="2"/>
+  <rect x="76" y="72" width="78" height="124" rx="8" fill="#1E2C24"/>
+  <rect x="86" y="84" width="58" height="36" rx="6" fill="#B9F227"/>
+  <rect x="86" y="128" width="26" height="26" rx="5" fill="#48A87E"/>
+  <rect x="118" y="128" width="26" height="26" rx="5" fill="#7CC4A0"/>
+  <rect x="86" y="162" width="58" height="14" rx="4" fill="#2E4539"/>
+  <!-- Wi-Fi LAN Bridge -->
+  <path d="M184 126 C214 102, 246 102, 276 126" stroke="#194D3B" stroke-width="2.4" stroke-dasharray="6 4"/>
+  <path d="M184 152 C214 176, 246 176, 276 152" stroke="#141714" stroke-width="2.4"/>
+  <circle cx="230" cy="139" r="14" fill="#B9F227" stroke="#141714" stroke-width="2"/>
+  <circle cx="230" cy="139" r="4" fill="#141714"/>
+  <!-- Desktop / Local Server -->
+  <rect x="292" y="76" width="132" height="108" rx="12" fill="#FFFFFF" stroke="#141714" stroke-width="2"/>
+  <rect x="308" y="94" width="100" height="14" rx="4" fill="#194D3B"/>
+  <rect x="308" y="118" width="66" height="10" rx="4" fill="#D5D0C3"/>
+  <rect x="308" y="136" width="84" height="10" rx="4" fill="#D5D0C3"/>
+  <rect x="308" y="156" width="100" height="12" rx="6" fill="#ECE8DE"/>
+  <rect x="308" y="156" width="76" height="12" rx="6" fill="#194D3B"/>
+  <rect x="332" y="194" width="52" height="10" rx="5" fill="#141714"/>
+  <text x="24" y="256" fill="#5A6158" font-family="ui-monospace, monospace" font-size="10">FIG 04 // MOBILE KOTLIN &amp; LAN SYNC</text>
+</svg>

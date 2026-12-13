@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" fill="none">
+  <defs>
+    <pattern id="g2" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#D9D3C5" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="280" fill="#ECE7DC"/>
+  <rect width="480" height="280" fill="url(#g2)"/>
+  <!-- Transparent Top Bar -->
+  <rect x="36" y="28" width="408" height="26" rx="8" fill="#141815" fill-opacity="0.92"/>
+  <circle cx="54" cy="41" r="4" fill="#B9F227"/>
+  <rect x="70" y="38" width="52" height="6" rx="3" fill="#E9E6DD" fill-opacity="0.8"/>
+  <rect x="366" y="38" width="62" height="6" rx="3" fill="#7CC4A0" fill-opacity="0.85"/>
+  <!-- Main Window + ScreenPen Stroke -->
+  <rect x="58" y="72" width="364" height="126" rx="14" fill="#FFFFFF" stroke="#141714" stroke-width="1.6"/>
+  <path d="M98 158 C148 92, 204 176, 266 112 C304 74, 342 132, 384 108" stroke="#194D3B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M98 158 C148 92, 204 176, 266 112 C304 74, 342 132, 384 108" stroke="#B9F227" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 8"/>
+  <circle cx="384" cy="108" r="6" fill="#141714" stroke="#B9F227" stroke-width="2.5"/>
+  <!-- GlassDock -->
+  <rect x="128" y="214" width="224" height="34" rx="17" fill="#141815" fill-opacity="0.9" stroke="#194D3B" stroke-width="1.5"/>
+  <rect x="152" y="223" width="16" height="16" rx="4" fill="#F6F4EE"/>
+  <rect x="184" y="223" width="16" height="16" rx="4" fill="#7CC4A0"/>
+  <rect x="216" y="223" width="16" height="16" rx="4" fill="#B9F227"/>
+  <rect x="248" y="223" width="16" height="16" rx="4" fill="#F6F4EE"/>
+  <rect x="280" y="223" width="16" height="16" rx="4" fill="#48A87E"/>
+  <rect x="312" y="223" width="16" height="16" rx="4" fill="#E9E6DD"/>
+  <text x="24" y="268" fill="#5A6158" font-family="ui-monospace, monospace" font-size="10">FIG 02 // WINDOWS NATIVE UI &amp; WPF TOOLS</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" fill="none">
+  <defs>
+    <pattern id="g1" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#22352B" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="280" fill="#121815"/>
+  <rect width="480" height="280" fill="url(#g1)"/>
+  <path d="M132 140H216M264 140L342 84M264 140L342 196" stroke="#46A67D" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="44" y="106" width="96" height="68" rx="12" fill="#192820" stroke="#7CC4A0" stroke-width="1.6"/>
+  <text x="62" y="136" fill="#7CC4A0" font-family="ui-monospace, monospace" font-size="10">COORDINATOR</text>
+  <text x="62" y="156" fill="#F6F4EE" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Task Router</text>
+  <circle cx="240" cy="140" r="30" fill="#194D3B" stroke="#B9F227" stroke-width="2"/>
+  <circle cx="240" cy="140" r="10" fill="#B9F227"/>
+  <rect x="338" y="52" width="102" height="62" rx="12" fill="#192820" stroke="#B9F227" stroke-width="1.6"/>
+  <text x="354" y="79" fill="#B9F227" font-family="ui-monospace, monospace" font-size="10">WORKER A</text>
+  <text x="354" y="98" fill="#F6F4EE" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Spec &amp; Review</text>
+  <rect x="338" y="166" width="102" height="62" rx="12" fill="#192820" stroke="#7CC4A0" stroke-width="1.6"/>
+  <text x="354" y="193" fill="#7CC4A0" font-family="ui-monospace, monospace" font-size="10">WORKER B</text>
+  <text x="354" y="212" fill="#F6F4EE" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Auto Verify</text>
+  <text x="24" y="256" fill="#7D9285" font-family="ui-monospace, monospace" font-size="10">FIG 01 // MULTI-AGENT ORCHESTRATION</text>
+</svg>

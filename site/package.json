@@ -1,0 +1,13 @@
+{
+  "name": "sea9612-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "vite build",
+    "stage:pages": "node scripts/stage-pages.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "devDependencies": { "vite": "^7.3.0" }
+}

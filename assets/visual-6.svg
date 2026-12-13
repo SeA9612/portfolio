@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" fill="none">
+  <defs>
+    <pattern id="g6" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#25362C" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="280" fill="#194D3B"/>
+  <rect width="480" height="280" fill="url(#g6)" opacity="0.6"/>
+  <!-- Modular Lego / Character Rig -->
+  <circle cx="240" cy="134" r="76" stroke="#B9F227" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <circle cx="240" cy="134" r="46" fill="#121815" stroke="#F6F4EE" stroke-width="2"/>
+  <circle cx="224" cy="128" r="5" fill="#B9F227"/>
+  <circle cx="256" cy="128" r="5" fill="#B9F227"/>
+  <path d="M226 149 Q240 160 254 149" stroke="#F6F4EE" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Orbiting Modules -->
+  <rect x="52" y="64" width="96" height="34" rx="17" fill="#121815" stroke="#B9F227" stroke-width="1.4"/>
+  <text x="72" y="85" fill="#F6F4EE" font-family="ui-monospace, monospace" font-size="10">VOICE · TTS</text>
+  <rect x="332" y="64" width="96" height="34" rx="17" fill="#121815" stroke="#7CC4A0" stroke-width="1.4"/>
+  <text x="352" y="85" fill="#F6F4EE" font-family="ui-monospace, monospace" font-size="10">RIG · LIVE2D</text>
+  <rect x="52" y="176" width="96" height="34" rx="17" fill="#121815" stroke="#7CC4A0" stroke-width="1.4"/>
+  <text x="72" y="197" fill="#F6F4EE" font-family="ui-monospace, monospace" font-size="10">MEMORY DB</text>
+  <rect x="332" y="176" width="96" height="34" rx="17" fill="#121815" stroke="#B9F227" stroke-width="1.4"/>
+  <text x="350" y="197" fill="#F6F4EE" font-family="ui-monospace, monospace" font-size="10">3D / GAME</text>
+  <path d="M148 82 L196 112 M332 82 L284 112 M148 192 L196 158 M332 192 L284 158" stroke="#B9F227" stroke-width="1.4" opacity="0.8"/>
+  <text x="24" y="256" fill="#C7E4D6" font-family="ui-monospace, monospace" font-size="10">FIG 06 // INTERACTIVE CHARACTER &amp; LAB</text>
+</svg>

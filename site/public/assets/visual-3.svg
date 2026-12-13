@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" fill="none">
+  <defs>
+    <pattern id="g3" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#1E3128" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="280" fill="#16211B"/>
+  <rect width="480" height="280" fill="url(#g3)"/>
+  <rect x="34" y="32" width="412" height="196" rx="14" fill="#101813" stroke="#2D4A3C" stroke-width="1.5"/>
+  <rect x="52" y="50" width="112" height="22" rx="11" fill="#194D3B"/>
+  <circle cx="67" cy="61" r="4" fill="#B9F227"/>
+  <text x="79" y="65" fill="#E8EFEA" font-family="ui-monospace, monospace" font-size="10">LIVE TELEMETRY</text>
+  <rect x="328" y="50" width="100" height="22" rx="6" fill="#1B2A22" stroke="#365A48"/>
+  <text x="344" y="65" fill="#B9F227" font-family="ui-monospace, monospace" font-size="10.5">RESILIENT UI</text>
+  <!-- Telemetry Chart -->
+  <path d="M56 184 L112 152 L166 164 L224 116 L282 132 L344 96 L422 108" stroke="#B9F227" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M56 184 L112 152 L166 164 L224 116 L282 132 L344 96 L422 108 L422 204 L56 204 Z" fill="#B9F227" fill-opacity="0.1"/>
+  <circle cx="224" cy="116" r="5" fill="#B9F227"/>
+  <circle cx="344" cy="96" r="5" fill="#F6F4EE" stroke="#B9F227" stroke-width="2"/>
+  <line x1="56" y1="204" x2="424" y2="204" stroke="#2B4236" stroke-width="1.4"/>
+  <text x="24" y="256" fill="#7D9285" font-family="ui-monospace, monospace" font-size="10">FIG 03 // LIVE WEB APPS &amp; DATA BOARDS</text>
+</svg>
