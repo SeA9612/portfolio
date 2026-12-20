@@ -1,30 +1,167 @@
 <!doctype html>
 <html lang="ko">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#194d3b" />
-    <meta name="description" content="SeA9612의 프로젝트 아카이브. 일상의 호기심에서 시작해 AI와 함께 만들고 배포한 도구와 실험을 소개합니다." />
-    <meta property="og:title" content="SeA9612 — 아이디어를 작동하는 것으로" />
-    <meta property="og:description" content="일상의 불편을 도구로 바꾸는 메이커의 프로젝트 아카이브." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://sea9612.github.io/portfolio/" />
-    <meta property="og:image" content="https://sea9612.github.io/portfolio/assets/hero-workbench.svg" />
-    <meta name="portfolio-version" content="2026-12-13-design-review" />
-    <link rel="canonical" href="https://sea9612.github.io/portfolio/" />
-    <link rel="icon" href="/portfolio/assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preload" href="/portfolio/assets/hero-workbench.svg" as="image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
-    <title>SeA9612 — 아이디어를 작동하는 것으로</title>
-    <script type="module" crossorigin src="/portfolio/assets/main-BlQKc4tt.js"></script>
-    <link rel="stylesheet" crossorigin href="/portfolio/assets/design-gl8UKDSL.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SeA9612 — 일하다 불편했던 문제를 바로 쓰는 도구로 바꾸는 실무 자동화·웹·데스크톱 제작 서비스">
+    <title>SeA9612 — 실무 문제 해결 서비스</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <script type="module" crossorigin src="./assets/index-B5ue01tM.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dq445QhA.css">
   </head>
-  <body>
-    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
-    <div id="app"></div>
-    <noscript><p style="padding:24px;font-family:system-ui">프로젝트 필터와 상세 내용을 보려면 JavaScript를 활성화해 주세요. <a href="https://github.com/SeA9612">GitHub 프로젝트 보기</a></p></noscript>
+  <body id="top">
+    <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+
+    <header class="svc-nav">
+      <div class="svc-nav-inner">
+        <a class="svc-brand" href="#top">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">SeA9612</span>
+          <span class="brand-tag">SERVICE</span>
+        </a>
+        <nav class="svc-links" aria-label="서비스 메뉴">
+          <a class="svc-link" href="#demo">라이브 체험</a>
+          <a class="svc-link" href="#plans">제공 트랙</a>
+          <a class="svc-link" href="#cases">구축 사례 19</a>
+          <a class="svc-link" href="#trust">운영 이력</a>
+        </nav>
+        <div class="svc-nav-actions">
+          <span class="live-status" id="nav-status">SKT Aleph 교육생 · 대전</span>
+          <a class="btn-cyan" href="#builder">도입 설계하기</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="svc-main" tabindex="-1">
+      <!-- 1. Hero + Interactive Problem-to-Solution Service Console -->
+      <section id="demo" class="svc-hero" aria-labelledby="hero-headline">
+        <div class="hero-intro">
+          <p class="hero-kicker" id="hero-kicker"></p>
+          <h1 id="hero-headline" class="hero-headline"></h1>
+          <p id="hero-subheadline" class="hero-subheadline"></p>
+          <dl class="hero-metrics" id="hero-metrics"></dl>
+        </div>
+
+        <div class="console-shell" aria-label="인터랙티브 서비스 시나리오 체험">
+          <div class="console-bar">
+            <span class="console-label">LIVE SERVICE SIMULATOR · 불편한 상황을 선택해 보세요</span>
+            <div class="scenario-tabs" id="scenario-tabs" role="tablist" aria-label="불편 상황 선택"></div>
+          </div>
+
+          <div class="console-stage" id="console-stage" role="tabpanel" aria-live="polite">
+            <div class="stage-copy">
+              <span class="stage-step">INPUT → SeA9612 SERVICE → OUTPUT</span>
+              <h2 class="stage-title" id="stage-title"></h2>
+              <p class="stage-summary" id="stage-summary"></p>
+              <ul class="stage-evidence" id="stage-evidence"></ul>
+              <div class="stage-actions">
+                <a class="btn-cyan" id="stage-live-link" target="_blank" rel="noopener noreferrer">실제 서비스 열어보기 ↗</a>
+                <a class="btn-ghost" href="#builder" id="stage-to-builder">이 방식으로 도입 설계</a>
+              </div>
+            </div>
+            <figure class="stage-visual">
+              <img id="stage-img" class="stage-img" width="1280" height="800" alt="">
+              <figcaption id="stage-caption" class="stage-caption"></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Service Tracks (3 Engagement Modes) -->
+      <section id="plans" class="plans-section" aria-labelledby="plans-title">
+        <div class="sec-head">
+          <span class="sec-kicker">SERVICE TRACKS</span>
+          <h2 id="plans-title" class="sec-title">어떤 방식으로 함께 일할 수 있나요?</h2>
+          <p class="sec-sub">필요한 문제의 성격에 맞춰 세 가지 트랙 중 하나로 SeA9612 서비스를 도입할 수 있습니다.</p>
+        </div>
+        <div class="tracks-grid" id="tracks-grid"></div>
+      </section>
+
+      <!-- 3. Service Case Library (19 Verified Projects) -->
+      <section id="cases" class="cases-section" aria-labelledby="cases-title">
+        <div class="sec-head sec-head--split">
+          <div>
+            <span class="sec-kicker">SERVICE CASES</span>
+            <h2 id="cases-title" class="sec-title">구축 사례 라이브러리 19선</h2>
+            <p class="sec-sub">실제 배포해 쓰는 서비스부터 내부 개요만 공개하는 프로젝트까지 모두 확인하세요.</p>
+          </div>
+          <span class="case-counter" id="case-counter" aria-live="polite" aria-atomic="true"></span>
+        </div>
+        <div class="case-filters" id="case-filters" role="group" aria-label="사례 분야 필터"></div>
+        <div class="case-list" id="case-list"></div>
+      </section>
+
+      <!-- 4. Track Record & Commitments -->
+      <section id="trust" class="trust-section" aria-labelledby="trust-title">
+        <div class="sec-head">
+          <span class="sec-kicker">TRACK RECORD &amp; COMMITMENTS</span>
+          <h2 id="trust-title" class="sec-title">현장을 아는 운영 이력과 서비스 약속</h2>
+          <p class="sec-sub">상담·네트워크·매장 운영·교육까지 직접 현장을 겪으며 쌓은 이력과 작업 원칙입니다.</p>
+        </div>
+        <div class="trust-grid">
+          <div class="trust-card">
+            <h3 class="trust-card-title">현장·운영 이력 (9건)</h3>
+            <ol class="career-rail" id="career-rail"></ol>
+          </div>
+          <div class="trust-card">
+            <h3 class="trust-card-title">확인된 자격·상태</h3>
+            <dl class="cred-list" id="cred-list"></dl>
+            <h3 class="trust-card-title trust-card-title--sub">서비스 약속 (작업 원칙)</h3>
+            <ul class="commitment-list" id="commitment-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Interactive Service Scope Builder -->
+      <section id="builder" class="builder-section" aria-labelledby="builder-title">
+        <div class="sec-head">
+          <span class="sec-kicker">SCOPE BUILDER</span>
+          <h2 id="builder-title" class="sec-title">SeA9612 서비스 도입 설계하기</h2>
+          <p class="sec-sub">원하는 트랙과 참고 사례를 고르면 바로 전달할 수 있는 도입 요청서가 완성됩니다.</p>
+        </div>
+        <div class="builder-grid">
+          <div class="builder-controls">
+            <div class="control-block">
+              <p class="control-label" id="track-select-label">1. 도입할 서비스 트랙 선택</p>
+              <div class="track-selector" id="builder-tracks" role="group" aria-labelledby="track-select-label"></div>
+            </div>
+            <div class="control-block">
+              <p class="control-label" id="ref-select-label">2. 참고하고 싶은 구축 사례 (선택 · 복수 가능)</p>
+              <div class="ref-chips" id="builder-refs" role="group" aria-labelledby="ref-select-label"></div>
+            </div>
+            <div class="control-block">
+              <label class="control-label" for="builder-note">3. 해결하고 싶은 상황 한 줄 메모 (선택)</label>
+              <input id="builder-note" class="note-input" type="text" maxlength="140" placeholder="예: 반복되는 운영 데이터 확인을 한 화면으로 줄이고 싶습니다">
+            </div>
+          </div>
+
+          <div class="builder-output" id="builder-output">
+            <div class="output-head">
+              <span class="output-badge">SERVICE BRIEF · 자동 생성</span>
+              <span class="output-meta" id="output-meta">선택 트랙 반영 중</span>
+            </div>
+            <label class="sr-only" for="scope-brief">자동 생성된 서비스 도입 요청서</label>
+            <textarea id="scope-brief" class="brief-textarea" rows="8" readonly></textarea>
+            <div class="output-actions">
+              <button class="btn-cyan" id="copy-brief-btn" type="button">도입 요청서 복사</button>
+              <a class="btn-ghost" id="builder-github" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="btn-ghost" id="builder-linkedin" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+            <p class="brief-feedback" id="brief-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="svc-footer">
+      <div class="svc-footer-inner">
+        <div class="footer-brand-wrap">
+          <strong>SeA9612 SERVICE</strong>
+          <p class="footer-privacy" id="footer-privacy"></p>
+        </div>
+        <nav class="footer-nav" id="footer-nav" aria-label="하단 링크"></nav>
+      </div>
+    </footer>
+
   </body>
 </html>
